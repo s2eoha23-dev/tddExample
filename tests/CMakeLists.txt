@@ -1,0 +1,8 @@
+add_executable(example_test example_test.cpp)
+add_executable(c_example_test c_example_test.cpp)
+
+target_link_libraries(example_test PRIVATE gtest_main tdd_example)
+target_link_libraries(c_example_test PRIVATE gtest_main tdd_example)
+
+gtest_discover_tests(example_test)
+gtest_discover_tests(c_example_test)
